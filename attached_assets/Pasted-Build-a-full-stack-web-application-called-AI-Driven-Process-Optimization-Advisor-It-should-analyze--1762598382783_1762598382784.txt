@@ -1,0 +1,131 @@
+Build a full-stack web application called AI-Driven Process Optimization Advisor.
+It should analyze industrial process data (like production speed, temperature, pressure, defect rate, and efficiency) and provide AI-based optimization recommendations.
+
+🧠 Core Functionalities
+
+1. Data Upload Module:
+
+Allow users to upload a CSV or use a sample dataset.
+
+Display uploaded data in a neat, scrollable table with column stats.
+
+
+
+2. Visualization Dashboard:
+
+Show interactive line and bar charts for efficiency, defect rate, and production speed trends using Chart.js or Recharts.
+
+Include a correlation heatmap for understanding parameter relationships.
+
+
+
+3. AI Analysis Engine (Backend):
+
+Implement in FastAPI using Python.
+
+Use pandas, numpy, and scikit-learn to train a regression model (e.g., RandomForestRegressor) predicting efficiency or defect rate.
+
+Include feature importance visualization to show which factors matter most.
+
+
+
+4. Optimization Advisor:
+
+Based on ML predictions, suggest parameter changes such as:
+“Increase temperature by 2°C to improve efficiency by 4%.”
+
+Use a simple optimization logic (grid search or heuristic rules).
+
+
+
+5. Interactive Simulation Panel:
+
+Add sliders or numeric inputs to adjust parameters (temperature, pressure, speed).
+
+Show live predictions when parameters change (use API calls to backend).
+
+
+
+6. Database Integration:
+
+Use SQLite + SQLAlchemy to store uploaded datasets, model results, and past analyses.
+
+Create endpoints /upload, /analyze, /history, /recommendations.
+
+
+
+7. Report Generation:
+
+Allow downloading a PDF or CSV summary of the analysis and recommendations.
+
+Include timestamps and improvement metrics.
+
+
+
+8. User Interface (Frontend):
+
+Build using React + TailwindCSS with a dark tech-themed design:
+
+Neon blue accents, soft shadows, glassmorphism cards.
+
+Animated transitions when new data or predictions appear.
+
+
+Include a left sidebar with sections: Dashboard, Upload, Optimize, History.
+
+
+
+9. Performance Insights:
+
+Display model accuracy metrics (R², MAE, MSE).
+
+Add a “Process Health Indicator” light (🟢 Optimal / 🟡 Acceptable / 🔴 Critical).
+
+
+
+10. Optional Advanced Features:
+
+Add anomaly detection using IsolationForest for outlier spotting.
+
+Forecast future efficiency with Prophet or LSTM (optional bonus).
+
+Send an email report summary to the user using SMTP.
+
+
+
+
+🧰 Tech Stack
+
+Frontend: React, TailwindCSS, Chart.js (or Recharts)
+
+Backend: FastAPI (Python), Pandas, Numpy, Scikit-learn, SQLAlchemy
+
+Database: SQLite
+
+Visualization: Plotly (for backend charts)
+
+Optional: Prophet / IsolationForest / Joblib for model saving
+
+
+🧩 Extra Details
+
+Preload a synthetic dataset generator for demo mode (simulate process data).
+
+Make it fully deployable on Replit with one start command.
+
+Use a futuristic UI theme: dark background, neon blue borders, rounded components, smooth animations.
+
+Provide a simple homepage with project title, short description, and a “Start Analysis” button.
+
+
+Output should include:
+
+Folder structure for frontend + backend
+
+Example FastAPI backend code
+
+React UI starter template with Tailwind setup
+
+Example synthetic data
+
+Instructions to run both frontend and backend on Replit
