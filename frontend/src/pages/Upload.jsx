@@ -63,12 +63,16 @@ const Upload = () => {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-3xl font-bold text-white mb-2">
-          Upload Process Data
-        </h1>
-        <p className="text-gray-400">
-          Upload your CSV file or use sample data to get started
-        </p>
+        <div className="flex items-center justify-between mb-2">
+        <div>
+          <h1 className="text-4xl font-bold text-white mb-2 bg-gradient-to-r from-neon-blue to-purple-500 bg-clip-text text-transparent">
+            Upload Data
+          </h1>
+          <p className="text-gray-300 text-lg">
+            📂 Upload your process data or use sample data to get started
+          </p>
+        </div>
+      </div>
       </div>
 
       <div className="glass-card p-8">

@@ -109,21 +109,31 @@ const Dashboard = () => {
 
   return (
     <div className="space-y-6">
-      <div className="flex items-center justify-between">
+      <div className="flex items-center justify-between mb-2">
         <div>
-          <h1 className="text-3xl font-bold text-white mb-2">
+          <h1 className="text-4xl font-bold text-white mb-2 bg-gradient-to-r from-neon-blue to-purple-500 bg-clip-text text-transparent">
             Process Optimization Dashboard
           </h1>
-          <p className="text-gray-400">
-            Real-time analysis and AI-powered recommendations
+          <p className="text-gray-300 text-lg">
+            🤖 Real-time analysis and AI-powered recommendations
           </p>
         </div>
         <button
           onClick={runAnalysis}
           disabled={loading || !data}
-          className="btn-neon disabled:opacity-50 disabled:cursor-not-allowed"
+          className="btn-neon disabled:opacity-50 disabled:cursor-not-allowed px-8 py-4 text-lg font-bold shadow-lg hover:shadow-neon flex items-center space-x-2"
         >
-          {loading ? 'Analyzing...' : 'Run AI Analysis'}
+          {loading ? (
+            <>
+              <span className="animate-spin">⚙️</span>
+              <span>Analyzing...</span>
+            </>
+          ) : (
+            <>
+              <span>🚀</span>
+              <span>Run AI Analysis</span>
+            </>
+          )}
         </button>
       </div>
 
