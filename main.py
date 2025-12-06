@@ -1,5 +1,5 @@
 def main():
-    print("Hello from repl-nix-workspace!")
+    pass
 
 
 if __name__ == "__main__":

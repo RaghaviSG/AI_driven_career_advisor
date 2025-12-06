@@ -33,3 +33,6 @@ dist/
 
 # Uploads
 backend/uploads/
+
+# Local configuration
+.local/
